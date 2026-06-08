@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vimal Raj — Full-Stack Developer</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Fresher full-stack developer. Python, Django, Flask, React, MySQL. Built a task management system, e-commerce platform, chat app, and more. PSN Engineering College. Actively looking for first role.">
+<meta property="og:title" content="Vimal Raj — Full-Stack Developer">
+<meta property="og:description" content="Fresher full-stack developer based in Tamil Nadu. Open to first role.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="bg-orb orb-1"></div>
+<div class="bg-orb orb-2"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">VR</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-mobile-btn" id="menuBtn" aria-label="Open menu">☰</button>
+</nav>
+
+<div class="mobile-overlay" id="overlay">
+
+<nav class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="menuClose" aria-label="Close menu">✕</button>
+  <a href="#about" class="mobile-nav-link">About</a>
+  <a href="#skills" class="mobile-nav-link">Skills</a>
+  <a href="#projects" class="mobile-nav-link">Work</a>
+  <a href="#education" class="mobile-nav-link">Education</a>
+  <a href="#contact" class="mobile-nav-link">Contact</a>
+</nav>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-particles" id="heroParticles"></div>
+  <div class="hero-number">001 / Introduction</div>
+  <h1 class="hero-name">
+    Vimal<br><span>Raj</span>
+  </h1>
+  <div class="hero-role">
+    <span class="typing-text" id="typingEl"></span>
+    <span class="cursor-blink" id="typingCursor"></span>
+  </div>
+  <p class="hero-tagline">I build things that work. Mostly.</p>
+  <div class="hero-ctas">
+    <a href="#projects" class="btn-primary">See my work →</a>
+    <a href="#contact" class="btn-ghost">Say hello</a>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label reveal">002 / About</div>
+    <div class="about-grid">
+      <div>
+        <h2 class="section-heading reveal">Who I am</h2>
+        <div class="about-prose">
+          <p class="reveal">My degree says Computer Science. My GitHub says I build things on weekends.</p>
+          <p class="reveal">I graduated with a B.E. in CSE from PSN Engineering College, Tamil Nadu — and somewhere in the middle of learning Python for the first time, something clicked. Not just "I can write code." More like: <em>I understand how systems fit together.</em> Backend talks to database talks to frontend, and you can trace the whole thing. That clarity became an obsession.</p>
+          <div class="about-pull reveal">"None of them are perfect. All of them taught me something."</div>
+          <p class="reveal">Since then I've built a chat app, a complaint management system, an e-commerce platform with MongoDB Atlas and JWT auth, and a full task management system with an admin analytics dashboard, file uploads, and 15+ documented REST API endpoints.</p>
+          <p class="reveal">I'm a fresher. I say that without apology. What I bring isn't years of meetings — it's a habit of actually building, an ability to learn fast, and the kind of hunger that makes me stay with a problem until I understand it.</p>
+          <p class="reveal">I'm looking for a team that ships real things and takes craft seriously.</p>
+        </div>
+        <div class="about-currently reveal">
+          <strong>Currently →</strong>
+          <span>deepening DSA practice · exploring system design · open to work</span>
+        </div>
+      </div>
+      <div class="about-photo-wrap reveal">
+        <div class="about-photo-frame">
+          <img
+            src="profile.jpeg"
+            alt="Vimal Raj — Full-Stack Developer"
+            width="380"
+            loading="lazy"
+            onerror="this.parentElement.parentElement.style.display='none'"
+          >
+        </div>
+        <p class="about-photo-caption">Vimal Raj · Tamil Nadu, India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-label reveal">003 / Skills</div>
+    <h2 class="section-heading reveal">What I work with</h2>
+
+    <div class="skills-group" data-cat="backend">
+      <div class="skills-group-label">Backend</div>
+      <div class="skills-tags" id="sg-backend">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Django</span>
+        <span class="skill-tag">Flask</span>
+        <span class="skill-tag">REST API Design</span>
+        <span class="skill-tag">JWT Auth</span>
+        <span class="skill-tag">SQLAlchemy</span>
+      </div>
+    </div>
+
+    <div class="skills-group" data-cat="frontend">
+      <div class="skills-group-label">Frontend</div>
+      <div class="skills-tags" id="sg-frontend">
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">Vite</span>
+        <span class="skill-tag">Tailwind CSS</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+        <span class="skill-tag">Axios</span>
+      </div>
+    </div>
+
+    <div class="skills-group" data-cat="database">
+      <div class="skills-group-label">Database</div>
+      <div class="skills-tags" id="sg-db">
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">MongoDB Atlas</span>
+        <span class="skill-tag">PyMySQL</span>
+      </div>
+    </div>
+
+    <div class="skills-group" data-cat="tools">
+      <div class="skills-group-label">Tools</div>
+      <div class="skills-tags" id="sg-tools">
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span>
+        <span class="skill-tag">Flask-CORS</span>
+        <span class="skill-tag">Flask-JWT-Extended</span>
+        <span class="skill-tag">Recharts</span>
+      </div>
+    </div>
+
+    <div class="skills-group" data-cat="learning">
+      <div class="skills-group-label">Always learning</div>
+      <div class="skills-tags" id="sg-learning">
+        <span class="skill-tag learning">Data Structures</span>
+        <span class="skill-tag learning">Algorithms</span>
+        <span class="skill-tag learning">System Design</span>
+        <span class="skill-tag learning">Node.js</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-label reveal">004 / Work</div>
+    <h2 class="section-heading reveal">Things I've built</h2>
+    <p class="projects-subline reveal">→ all on GitHub, all mine</p>
+
+    <!-- Featured -->
+    <div class="project-featured">
+      <div class="project-badge">Featured · Most Complex Build</div>
+      <h3 class="project-title">Smart Task & Team Management</h3>
+      <p class="project-desc">A project and task management system with JWT auth, role-based access, file attachments, an admin analytics dashboard, and a REST API with 15+ documented endpoints. Built with Flask on the back, React + Vite on the front, and MySQL via SQLAlchemy.</p>
+      <ul class="project-highlights">
+        <li>User &amp; Admin roles with separate access</li>
+        <li>Full CRUD for projects, tasks, comments</li>
+        <li>File uploads attached to tasks</li>
+        <li>Analytics dashboard — Recharts, admin-only</li>
+        <li>Proper MVC: models, controllers, routes, middleware</li>
+        <li>15+ documented REST API endpoints</li>
+      </ul>
+      <div class="project-footer">
+        <div class="stack-tags">
+          <span class="stack-tag">Flask</span>
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">Vite</span>
+          <span class="stack-tag">MySQL</span>
+          <span class="stack-tag">SQLAlchemy</span>
+          <span class="stack-tag">JWT</span>
+          <span class="stack-tag">Tailwind</span>
+          <span class="stack-tag">Recharts</span>
+        </div>
+        <a href="https://github.com/vimalraj1112/smart_project" target="_blank" rel="noopener" class="project-link">
+          GitHub
+          <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Grid -->
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="card-number">02</div>
+        <h3 class="card-title">Mini E-Commerce</h3>
+        <p class="card-desc">Full-stack shopping platform. Browse, search, cart, checkout — plus an admin panel to manage products with image uploads and order status flow. MongoDB Atlas for the DB (cloud, not local).</p>
+        <div class="stack-tags" style="margin-bottom:20px">
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">Flask</span>
+          <span class="stack-tag">MongoDB Atlas</span>
+          <span class="stack-tag">JWT</span>
+          <span class="stack-tag">Tailwind</span>
+        </div>
+        <div style="margin-top:auto">
+          <a href="https://github.com/vimalraj1112/E_commerce" target="_blank" rel="noopener" class="project-link">
+            GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-number">03</div>
+        <h3 class="card-title">Online Complaint System</h3>
+        <p class="card-desc">Complaint submission and tracking with file upload support. Not a spaghetti app.py — proper MVC with config, controllers, routes, and middleware layers separated.</p>
+        <div class="stack-tags" style="margin-bottom:20px">
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">Flask</span>
+          <span class="stack-tag">JavaScript</span>
+          <span class="stack-tag">MySQL</span>
+        </div>
+        <div style="margin-top:auto">
+          <a href="https://github.com/vimalraj1112/online_complaint_system" target="_blank" rel="noopener" class="project-link">
+            GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-number">04</div>
+        <h3 class="card-title">VV Chat App</h3>
+        <p class="card-desc">A real-time chat application. Python handles the backend; the browser handles the chat interface. 17 commits — something got iterated, not just initialised and left.</p>
+        <div class="stack-tags" style="margin-bottom:20px">
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">HTML</span>
+          <span class="stack-tag">JavaScript</span>
+        </div>
+        <div style="margin-top:auto">
+          <a href="https://github.com/vimalraj1112/VV_chat_app" target="_blank" rel="noopener" class="project-link">
+            GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-number">05</div>
+        <h3 class="card-title">Taxi Booking App</h3>
+        <p class="card-desc">A ride-booking concept — Uber as a learning project. Fullstack, with a Python backend and a frontend that actually got styled (CSS is the second-biggest language in the repo, at 32.7%).</p>
+        <div class="stack-tags" style="margin-bottom:20px">
+          <span class="stack-tag">JavaScript</span>
+          <span class="stack-tag">CSS</span>
+          <span class="stack-tag">Python</span>
+        </div>
+        <div style="margin-top:auto">
+          <a href="https://github.com/vimalraj1112/Taxi" target="_blank" rel="noopener" class="project-link">
+            GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card card-dsa" style="grid-column: 1 / -1; max-width: 480px;">
+        <div class="card-number">06</div>
+        <h3 class="card-title">DSA Practice</h3>
+        <p class="card-desc">An ongoing Python repo for Data Structures &amp; Algorithms practice. It has one commit message philosophy: <em>"Consistency....."</em><br><br>Five dots. Said everything.</p>
+        <div class="stack-tags" style="margin-bottom:20px">
+          <span class="stack-tag">Python</span>
+        </div>
+        <div style="margin-top:auto">
+          <a href="https://github.com/vimalraj1112/DSA-Leaner" target="_blank" rel="noopener" class="project-link">
+            GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <div class="section-label reveal">005 / Background</div>
+    <h2 class="section-heading reveal">How I got here</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2022 – 2026</div>
+        <div class="timeline-event">B.E. Computer Science & Engineering</div>
+        <div class="timeline-detail">PSN Engineering College, Tamil Nadu</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2023</div>
+        <div class="timeline-event">Fell into Python. Didn't leave.</div>
+        <div class="timeline-detail">Web fundamentals, first scripting experiments</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2025</div>
+        <div class="timeline-event">First fullstack experience</div>
+        <div class="timeline-detail">Django, Flask, backend systems — understanding how servers think</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2026</div>
+        <div class="timeline-event">Final year. Went deep.</div>
+        <div class="timeline-detail">React, the DSA grind begins, built the task management system with JWT and analytics</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2026</div>
+        <div class="timeline-event">Graduated</div>
+        <div class="timeline-detail">B.E. in Computer Science & Engineering · PSN Engineering College</div>
+      </div>
+
+      <div class="timeline-item active">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">Now</div>
+        <div class="timeline-event">Building. Looking for the right team.</div>
+        <div class="timeline-detail">Open to first professional role · Tamil Nadu / Remote</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label reveal">006 / Contact</div>
+    <h2 class="section-heading reveal">Let's build something.</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-intro reveal">I'm looking for my first role and I'm open to interesting conversations. I reply to everything — usually the same day.</p>
+        <div class="contact-links reveal">
+          <a href="mailto:vimalraj07145@gmail.com" class="contact-link">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 8l10 7 10-7"/></svg>
+            </div>
+            <span>vimalraj07145@gmail.com</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+          <a href="https://wa.me/919080949422" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            </div>
+            <span>WhatsApp · +91 90809 49422</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+          <a href="https://linkedin.com/in/vimal-raj11" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <span>linkedin.com/in/vimal-raj11</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+          <a href="https://github.com/vimalraj1112" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            </div>
+            <span>github.com/vimalraj1112</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <h3>Send a message</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" id="sendBtn" class="btn-primary" style="width:100%; justify-content:center;">Send →</button>
+        </form>
+        <p id="formMsg" style="display:none; font-family:var(--font-mono); font-size:13px; color:var(--teal); margin-top:12px;">Message sent successfully. Thank you for contacting me!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-copy">© 2026 Vimal Raj</span>
+  <span class="footer-right">// built with curiosity and caffeine</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  emailjs.init({
+    publicKey: "HWy2KOH7D9oDWASFb",
+  });
+</script>
+
+<script src="script.js">
+
+</script>
+</body>
+</html>
