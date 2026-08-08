@@ -305,6 +305,29 @@ nav.scrolled {
   transform: translateY(-2px);
 }
 
+.btn-resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--teal);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 13px 28px;
+  border-radius: 3px;
+  border: 1.5px solid var(--teal);
+  transition: background 0.2s, transform 0.15s var(--ease);
+  cursor: pointer;
+}
+.btn-resume:hover {
+  background: rgba(0,200,160,0.1);
+  transform: translateY(-2px);
+}
+
 .hero-scroll {
   position: absolute;
   bottom: 40px;
@@ -684,6 +707,13 @@ section {
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
 }
 
 .projects-grid {
@@ -1189,7 +1219,7 @@ footer {
     gap: 12px;
     margin-top: 32px;
   }
-  .btn-primary, .btn-ghost {
+  .btn-primary, .btn-ghost, .btn-resume {
     width: 100%;
     justify-content: center;
     font-size: 12px;

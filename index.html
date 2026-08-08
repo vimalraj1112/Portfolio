@@ -6,7 +6,7 @@
 <title>Vimal Raj — Full-Stack Developer</title>
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
-<meta name="description" content="Fresher full-stack developer. Python, Django, Flask, React, MySQL. Built a task management system, e-commerce platform, chat app, and more. PSN Engineering College. Actively looking for first role.">
+<meta name="description" content="Fresher full-stack developer. Python, Django, Flask, React, MySQL. Built VChaTie, a real-time chat app with WebSockets, plus task management and e-commerce platforms. PSN Engineering College. Open to first role.">
 <meta property="og:title" content="Vimal Raj — Full-Stack Developer">
 <meta property="og:description" content="Fresher full-stack developer based in Tamil Nadu. Open to first role.">
 <meta property="og:type" content="website">
@@ -61,6 +61,7 @@
   <p class="hero-tagline">I build things that work. Mostly.</p>
   <div class="hero-ctas">
     <a href="#projects" class="btn-primary">See my work →</a>
+    <a href="Vimal_Raj_Resume.pdf" download class="btn-resume">Download Resume ↓</a>
     <a href="#contact" class="btn-ghost">Say hello</a>
   </div>
   <div class="hero-scroll">
@@ -80,7 +81,7 @@
           <p class="reveal">My degree says Computer Science. My GitHub says I build things on weekends.</p>
           <p class="reveal">I graduated with a B.E. in CSE from PSN Engineering College, Tamil Nadu — and somewhere in the middle of learning Python for the first time, something clicked. Not just "I can write code." More like: <em>I understand how systems fit together.</em> Backend talks to database talks to frontend, and you can trace the whole thing. That clarity became an obsession.</p>
           <div class="about-pull reveal">"None of them are perfect. All of them taught me something."</div>
-          <p class="reveal">Since then I've built a chat app, a complaint management system, an e-commerce platform with MongoDB Atlas and JWT auth, and a full task management system with an admin analytics dashboard, file uploads, and 15+ documented REST API endpoints.</p>
+          <p class="reveal">Since then I've built VChaTie — a real-time, WhatsApp-style chat app with WebSockets, live read receipts and typing indicators — plus a complaint management system, an e-commerce platform with MongoDB Atlas and JWT auth, and a full task management system with an admin analytics dashboard, file uploads, and 15+ documented REST API endpoints.</p>
           <p class="reveal">I'm a fresher. I say that without apology. What I bring isn't years of meetings — it's a habit of actually building, an ability to learn fast, and the kind of hunger that makes me stay with a problem until I understand it.</p>
           <p class="reveal">I'm looking for a team that ships real things and takes craft seriously.</p>
         </div>
@@ -116,9 +117,12 @@
       <div class="skills-tags" id="sg-backend">
         <span class="skill-tag">Python</span>
         <span class="skill-tag">Django</span>
+        <span class="skill-tag">Django Channels</span>
         <span class="skill-tag">Flask</span>
         <span class="skill-tag">REST API Design</span>
         <span class="skill-tag">JWT Auth</span>
+        <span class="skill-tag">WebSocket</span>
+        <span class="skill-tag">Redis</span>
         <span class="skill-tag">SQLAlchemy</span>
       </div>
     </div>
@@ -177,32 +181,38 @@
 
     <!-- Featured -->
     <div class="project-featured">
-      <div class="project-badge">Featured · Most Complex Build</div>
-      <h3 class="project-title">Smart Task & Team Management</h3>
-      <p class="project-desc">A project and task management system with JWT auth, role-based access, file attachments, an admin analytics dashboard, and a REST API with 15+ documented endpoints. Built with Flask on the back, React + Vite on the front, and MySQL via SQLAlchemy.</p>
+      <div class="project-badge">Featured · Main Project</div>
+      <h3 class="project-title">VChaTie — Real-Time Chat Application</h3>
+      <p class="project-desc">A WhatsApp-inspired real-time chat app built with Django Channels and WebSockets. Messages arrive in sub-second time through a Redis channel layer, with live read receipts, typing indicators and presence tracking — the whole WhatsApp core experience, shipped.</p>
       <ul class="project-highlights">
-        <li>User &amp; Admin roles with separate access</li>
-        <li>Full CRUD for projects, tasks, comments</li>
-        <li>File uploads attached to tasks</li>
-        <li>Analytics dashboard — Recharts, admin-only</li>
-        <li>Proper MVC: models, controllers, routes, middleware</li>
-        <li>15+ documented REST API endpoints</li>
+        <li>Real-time messaging via WebSockets (Django Channels + Redis)</li>
+        <li>Live read receipts — single/double/blue tick, updating instantly</li>
+        <li>Typing indicators &amp; app-wide online/offline presence</li>
+        <li>1-on-1 &amp; group chats · image/video/voice messages · reply/quote</li>
+        <li>Voice &amp; video calls over WebRTC, logged into the chat</li>
+        <li>Token-based REST API + infinite-scroll chat history</li>
+        <li>Security: ownership checks + automated tests</li>
       </ul>
       <div class="project-footer">
         <div class="stack-tags">
-          <span class="stack-tag">Flask</span>
-          <span class="stack-tag">React</span>
-          <span class="stack-tag">Vite</span>
+          <span class="stack-tag">Django</span>
+          <span class="stack-tag">Django Channels</span>
+          <span class="stack-tag">WebSocket</span>
+          <span class="stack-tag">Redis</span>
           <span class="stack-tag">MySQL</span>
-          <span class="stack-tag">SQLAlchemy</span>
-          <span class="stack-tag">JWT</span>
-          <span class="stack-tag">Tailwind</span>
-          <span class="stack-tag">Recharts</span>
+          <span class="stack-tag">DRF</span>
+          <span class="stack-tag">JavaScript</span>
         </div>
-        <a href="https://github.com/vimalraj1112/smart_project" target="_blank" rel="noopener" class="project-link">
-          GitHub
-          <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-        </a>
+        <div class="project-actions">
+          <a href="https://github.com/vimalraj1112/VChaTie" target="_blank" rel="noopener" class="project-link">
+            GitHub
+            <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+          <a href="https://vchatieapp.onrender.com" target="_blank" rel="noopener" class="project-link">
+            Live demo
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+        </div>
       </div>
     </div>
 
@@ -211,6 +221,26 @@
 
       <div class="project-card">
         <div class="card-number">02</div>
+        <h3 class="card-title">Smart Task &amp; Team Management</h3>
+        <p class="card-desc">Final-year project: task and team management with JWT auth, role-based access, file attachments, an admin analytics dashboard, and a REST API with 15+ documented endpoints. Flask on the back, React + Vite on the front, MySQL via SQLAlchemy.</p>
+        <div class="stack-tags" style="margin-bottom:20px">
+          <span class="stack-tag">Flask</span>
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">Vite</span>
+          <span class="stack-tag">MySQL</span>
+          <span class="stack-tag">SQLAlchemy</span>
+          <span class="stack-tag">JWT</span>
+          <span class="stack-tag">Recharts</span>
+        </div>
+        <div style="margin-top:auto">
+          <a href="https://github.com/vimalraj1112/smart_project" target="_blank" rel="noopener" class="project-link">
+            GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-number">03</div>
         <h3 class="card-title">Mini E-Commerce</h3>
         <p class="card-desc">Full-stack shopping platform. Browse, search, cart, checkout — plus an admin panel to manage products with image uploads and order status flow. MongoDB Atlas for the DB (cloud, not local).</p>
         <div class="stack-tags" style="margin-bottom:20px">
@@ -228,7 +258,7 @@
       </div>
 
       <div class="project-card">
-        <div class="card-number">03</div>
+        <div class="card-number">04</div>
         <h3 class="card-title">Online Complaint System</h3>
         <p class="card-desc">Complaint submission and tracking with file upload support. Not a spaghetti app.py — proper MVC with config, controllers, routes, and middleware layers separated.</p>
         <div class="stack-tags" style="margin-bottom:20px">
@@ -239,22 +269,6 @@
         </div>
         <div style="margin-top:auto">
           <a href="https://github.com/vimalraj1112/online_complaint_system" target="_blank" rel="noopener" class="project-link">
-            GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="card-number">04</div>
-        <h3 class="card-title">VV Chat App</h3>
-        <p class="card-desc">A real-time chat application. Python handles the backend; the browser handles the chat interface. 17 commits — something got iterated, not just initialised and left.</p>
-        <div class="stack-tags" style="margin-bottom:20px">
-          <span class="stack-tag">Python</span>
-          <span class="stack-tag">HTML</span>
-          <span class="stack-tag">JavaScript</span>
-        </div>
-        <div style="margin-top:auto">
-          <a href="https://github.com/vimalraj1112/VV_chat_app" target="_blank" rel="noopener" class="project-link">
             GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
         </div>
@@ -324,6 +338,20 @@
 
       <div class="timeline-item">
         <div class="timeline-dot"></div>
+        <div class="timeline-year">2025</div>
+        <div class="timeline-event">Python Full Stack Trainee — INFOSMITE</div>
+        <div class="timeline-detail">3-month structured program · Python, Flask &amp; Django · built a mini e-commerce</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2026</div>
+        <div class="timeline-event">Full Stack Developer Intern — COGNIFYS</div>
+        <div class="timeline-detail">1 month · team-based full-stack features across backend logic and UI</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
         <div class="timeline-year">2026</div>
         <div class="timeline-event">Final year. Went deep.</div>
         <div class="timeline-detail">React, the DSA grind begins, built the task management system with JWT and analytics</div>
@@ -369,6 +397,13 @@
             </div>
             <span>WhatsApp · +91 90809 49422</span>
             <span class="contact-link-arrow">→</span>
+          </a>
+          <a href="Vimal_Raj_Resume.pdf" download class="contact-link">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>
+            </div>
+            <span>Download Resume (PDF)</span>
+            <span class="contact-link-arrow">↓</span>
           </a>
           <a href="https://linkedin.com/in/vimal-raj11" target="_blank" rel="noopener" class="contact-link">
             <div class="contact-link-icon">
